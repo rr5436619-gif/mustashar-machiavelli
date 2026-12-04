@@ -253,6 +253,7 @@ out.innerHTML='<div class="sec err"></div>';out.firstChild.textContent=L.netErr;
 }finally{btn.disabled=false}
 };
 // back from the checkout: show where the key is
+if(/[?&]demo=1/.test(location.search)&&lang==="ar"){q.value="شريكي في المشروع يتخذ القرارات وحده، وأريد استعادة التوازن دون أن نخسر الشراكة.";render("## قراءة الموقف\nشريكك يملأ فراغاً تركته أنت. السلطة في أي شراكة تذهب لمن يتحرّك أولاً.\n## ما يقوله «الأمير»\nالحاكم الحكيم يبني قوته بهدوء قبل أن يطالب بها، ولا يدخل صراعاً لا يضمن نتيجته.\n## خطة عملية\n1. اجمع الأرقام والوقائع قبل أي نقاش.\n2. اقترح نظاماً مكتوباً لتوزيع القرارات بدل لوم الأشخاص.\n3. ابدأ بقرار صغير تتولاه وحدك ونجاحه مضمون.\n## تحذير\nلا تهدّد بالانسحاب إلا إذا كنت مستعداً له فعلاً.")}
 if(!IOS&&/checkout|customer_session/.test(location.search)){pay.hidden=false;status.textContent=L.thanks}
 })();
 </script>
